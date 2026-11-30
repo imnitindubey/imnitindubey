@@ -1,5 +1,5 @@
 
-# Nitin Sk Dubey
+# Nitin Dubey
 
 ### Cybersecurity Professional | CISSP | CCSP | CEH
 
