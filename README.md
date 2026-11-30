@@ -9,7 +9,7 @@ Cloud Security | Application Security | AI Security | DevSecOps | Security Engin
 
 ## About Me
 
-I am a cybersecurity professional with 7+ years of experience
+I am a cybersecurity professional with 8 years of experience
 across information security, security consulting and
 infrastructure engineering.
 
